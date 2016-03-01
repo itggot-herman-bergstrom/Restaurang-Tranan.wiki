@@ -18,3 +18,12 @@ Ernst Kirchsteiger: I ett avsnitt i Sommar Med Ernst (2016 edition) har Ernst en
 Han blir sugen på att boka. Han letar fram numret till Tranan under fliken reservera och slår oss en signal. När vi får höra att sjjälvaste Ernst Kirchsteiger vill äta på vår zeppelinare avbokar vi de som redan hade tid då Ernst vill äta. Han undrar också förstås hur man tar sig ombord och får reda på att man går ombord i Monaco. 
 
 Mark Zuckerberg: Som den nytänkande entreprenören som han är så blev Zuckerberg alldeles förtjust vid tanken av att äta sin 5-rättersmiddag på en zeppelinare ovanför Monacos hamn. Han går därför in på Restaurang Tranans hemsida som han fick höra talas om när han läste dagens utgåva av “rich people  magazine”. Han vill läsa mer om restaurangen och dess skapare och klickar därför på “om”-knappen. Han är inte särskilt intresserad av menyn då han uppskattar all mat och är tillräckligt superstenrik för att inte behöva bry sig om priserna. Han beger sig därför genast in under fliken “reservera” där han hittar telefon-nummret som man ska ringa vid bokning av bord. 
+
+CRAP, Rule of Thirds & Målgruppsanpassning
+Vi använder oss av CRAP-lagen genom att anpassa de saker som är lika varandra så att man tydligt ser det, vi ser till att allt passar snyggt ihop och så att man ser att allt hör ihop. Vi ser även till att saker som hör ihop finns nära varann, som t.ex länkar till meny och bilder o.s.v.
+
+
+Vi försöker se till att några av bilderna vi ska ha i vår header följer rule of thirds genom att ha motiv och liknande där rutorna korsar varann.
+
+Vi anpassar hemsidan till vår målgrupp(finsmakare, snobbiga, rika) genom att ha en stilren, classy hemsida som har en snygg färgpalett med fina färger. En sida med hög stil helt enkelt.
+
