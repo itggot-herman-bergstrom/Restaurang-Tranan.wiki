@@ -28,5 +28,7 @@ Vi försöker se till att några av bilderna vi ska ha i vår header följer rul
 Vi anpassar hemsidan till vår målgrupp(finsmakare, snobbiga, rika) genom att ha en stilren, classy hemsida som har en snygg färgpalett med fina färger. En sida med hög stil helt enkelt.
 
 
+
+
 [Se vår modell/sitemap](https://github.com/itggot-herman-bergstrom/Restaurang-Tranan/wiki/modell---sitemap)
 
